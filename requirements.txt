@@ -46,7 +46,6 @@ pdfplumber==0.11.9
 pillow==12.1.0
 protobuf==6.33.5
 pyarrow==23.0.0
-PyAudio==0.2.14
 pycparser==3.0
 pydantic==2.12.5
 pydantic_core==2.41.5

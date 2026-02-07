@@ -1,0 +1,30 @@
+{
+  "passport": {
+    "name": "Passport Services",
+    "url": "https://www.passportindia.gov.in/"
+  },
+  "driving_license": {
+    "name": "Driving License Services",
+    "url": "https://parivahan.gov.in/"
+  },
+  "pan card" :{
+    "name" : "Pan Card Services",
+    "url" : "https://onlineservices.proteantech.in/paam/endUserRegisterContact.html"
+  },
+  "voter card" : {
+    "name" : "Voter card services",
+    "url" :"https://voters.eci.gov.in/"
+  },
+  "birth certificate" :{
+    "name" : "Birth Certificate",
+    "url" : "https://services.india.gov.in/service/detail/apply-for-birth-certificate-cdma-andhra-pradesh"
+  },
+  "death certificate":{
+    "name" : "Deaath Certificate",
+    "url" : "https://services.india.gov.in/service/detail/andhra-pradesh-death-certificate-cdma-1"
+  },
+  "aadhar":{
+    "name" : "Aadhar Services",
+    "url" : "https://uidai.gov.in/en/my-aadhaar/about-your-aadhaar/aadhaar-enrolment.html"
+  }
+}
